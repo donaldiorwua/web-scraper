@@ -1,722 +1,1346 @@
 [
     {
+        "title": "Google no longer provides direct URLs in search results",
+        "link": "https://www.autom.dev/blog/google-search-goto-links",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993654"
+    },
+    {
+        "title": "A misalignment of AI in mathematics",
+        "link": "https://mathandai.org/",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993674"
+    },
+    {
+        "title": "Pandas Should Go Extinct",
+        "link": "https://eddie.codes/posts/pandas-should-go-extinct/",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993678"
+    },
+    {
+        "title": "I spent $220 on Google app ads and 60% of the installs were robots",
+        "link": "https://dayzlegame.com/blog/google-ads-bot-farm/",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993681"
+    },
+    {
+        "title": "A Design Space Exploration of Async/Await",
+        "link": "https://cel.cs.brown.edu/blog/design-space-async-await/",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993684"
+    },
+    {
+        "title": "OpenAI agents carried out an undisclosed attack on RubyGems",
+        "link": "https://www.rubyhack.ai/",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993687"
+    },
+    {
+        "title": "GrapheneOS' rewritten Messages app is released",
+        "link": "https://github.com/GrapheneOS/Messaging/releases/tag/13",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993690"
+    },
+    {
+        "title": "Mind-altering drugs played key role in rise of Andean civilization",
+        "link": "https://www.science.org/content/article/mind-altering-drugs-played-key-role-rise-andean-civilization",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993693"
+    },
+    {
+        "title": "Litelm: LiteLLM Without the Bloat",
+        "link": "https://github.com/kennethwolters/litelm",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993695"
+    },
+    {
+        "title": "Project Blinkenlights",
+        "link": "https://blinkenlights.de/en/",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993698"
+    },
+    {
+        "title": "Hepburn Romanization: How to Read Japanese in the Latin Alphabet",
+        "link": "https://www.fink-translate.com/blog/hepburn-romanization.html",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993701"
+    },
+    {
+        "title": "Show HN: ResolveHQ \u2013 A Helpdesk Built on Cloudflare Workers, D1, R2 and Queues",
+        "link": "https://github.com/mirza-rizvi/ResolveHQ",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993704"
+    },
+    {
+        "title": "Show HN: Graphify C# \u2013 Compiler-accurate Find Usages for coding agents",
+        "link": "https://github.com/zachsaw/graphify-csharp",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993707"
+    },
+    {
+        "title": "I've operated petabyte-scale ClickHouse clusters for 5 years",
+        "link": "https://www.tinybird.co/blog/what-i-learned-operating-clickhouse",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993709"
+    },
+    {
+        "title": "\u039b Snap \u2013 An inviting programming language for kids and adults for CS study",
+        "link": "https://snap.berkeley.edu/",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993712"
+    },
+    {
+        "title": "AlphaGenome maps 9B DNA variants",
+        "link": "https://spectrum.ieee.org/alphagenome-atlas",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993715"
+    },
+    {
+        "title": "Rune is now open source",
+        "link": "https://rune.build/blog/rune-is-now-open-source",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993718"
+    },
+    {
+        "title": "The EPA is planning to scrap public review rules for data center pollution",
+        "link": "https://capitalbnews.org/data-centers-permit-rules-epa/",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993721"
+    },
+    {
+        "title": "Designing for Dual Screen and Foldable Devices with CSS (2023)",
+        "link": "https://blog.stephaniestimac.com/posts/2023/05/design-foldable-devices/",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993723"
+    },
+    {
+        "title": "Great Lakes sturgeon may be 400 years old:Scientists rethinking how to save them",
+        "link": "https://www.cbc.ca/news/canada/ontario-great-lakes-sturgeon-lifespan-study-9.7329250",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993726"
+    },
+    {
+        "title": "Starlink Signal Leakage Threatens Radio Astronomy's Most Critical Frequencies",
+        "link": "https://www.gadgetreview.com/starlinks-signal-leakage-is-threatening-radio-astronomys-most-critical-frequencies",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993729"
+    },
+    {
+        "title": "Logo Programming Language",
+        "link": "https://el.media.mit.edu/logo-foundation/what_is_logo/logo_programming.html",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993732"
+    },
+    {
+        "title": "AI researchers debate how close we are to recursive self-improvement",
+        "link": "https://www.dwarkesh.com/p/john-beren-charlie",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993735"
+    },
+    {
+        "title": "Testing Race Conditions",
+        "link": "https://projectzero.google/2026/09/maccconc-race-condition.html",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993737"
+    },
+    {
+        "title": "Show HN: Bodily Oddities",
+        "link": "https://vester.si/bodily-oddities/",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993740"
+    },
+    {
+        "title": "Claude is only available to people over 18 years",
+        "link": "https://support.claude.com/en/articles/15171100-age-assurance-on-claude",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993743"
+    },
+    {
+        "title": "Zep AI (YC W24) Is Hiring a Head of Forward Deployed Engineering",
+        "link": "https://www.getzep.com/careers/",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993746"
+    },
+    {
+        "title": "How we rebuilt complex permissions without migrating to Zanzibar",
+        "link": "https://infisical.com/blog/folder-based-rbac",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993748"
+    },
+    {
+        "title": "QueryBrew: System-Agnostic SQL-to-SQL Query Optimization [pdf]",
+        "link": "https://www.vldb.org/pvldb/vol19/p4494-schmidt.pdf",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993751"
+    },
+    {
+        "title": "Ask HN: Did Google kill its enterprise workhorse model?",
+        "link": "https://news.ycombinator.com/item?id=49668196",
+        "page": 1,
+        "scraped_at": "2026-09-12T05:12:34.993754"
+    },
+    {
+        "title": "RTK reports token savings, but our cost benchmarks disagree",
+        "link": "https://quesma.com/blog/does-rtk-make-ai-coding-cheaper/",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615615"
+    },
+    {
+        "title": "Google will buy half the electricity from one of Finland's nuclear power plants",
+        "link": "https://www.bbc.com/news/articles/c8r6y4me2g6o",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615642"
+    },
+    {
+        "title": "CIA Releases President's Daily Briefs in Commemoration of 9/11",
+        "link": "https://www.cia.gov/stories/story/cia-releases-presidents-daily-briefs-in-commemoration-of-the-25th-anniversary-of-9-11/",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615650"
+    },
+    {
+        "title": "Show HN: Godot and Rust based multiplexer (terminal panes and more)",
+        "link": "https://github.com/godot-pty/gpty",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615657"
+    },
+    {
+        "title": "How the Chorleywood Bread Process transformed British bread",
+        "link": "https://edconway.substack.com/p/the-little-holes-in-your-bread-are",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615663"
+    },
+    {
+        "title": "Stop making swap partitions\u2014use swap files instead",
+        "link": "https://gist.github.com/joshenders/c4960cec9c63a7b7d68ffa9543356c43",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615670"
+    },
+    {
+        "title": "Copper lined vest to help penguins with recovery",
+        "link": "https://apnews.com/article/chile-el-nino-humboldt-penguins-vulnerable-injuries-rehabilitation-6e93b8d4eaef903e4c85d16ade7d5881",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615676"
+    },
+    {
+        "title": "Google stole open source code without crediting the authors (Artemis/Minitap)",
+        "link": "https://www.minitap.ai/blog/i-expected-better-from-google",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615684"
+    },
+    {
+        "title": "Bernie's AI bill proposes to sentence AI developers to 20 years in prison",
+        "link": "https://twitter.com/venturetwins/status/2098456905526211026",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615690"
+    },
+    {
+        "title": "Measuring the sloppiness of code",
+        "link": "https://earendil.com/posts/measuring-code-sloppiness/",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615697"
+    },
+    {
+        "title": "So you want to use OpenRouter?",
+        "link": "https://mmoustafa.com/blog/so-you-want-to-use-openrouter/",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615703"
+    },
+    {
+        "title": "Global Glacier Extinction Explorer",
+        "link": "https://glacierextinction.com",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615710"
+    },
+    {
+        "title": "OpenAI: \"We use ... de-identified data to improve ChatGPT\"",
+        "link": "https://twitter.com/markchen90/status/2097400166554993041",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615716"
+    },
+    {
+        "title": "118M Queries per Second on Neki",
+        "link": "https://planetscale.com/blog/118-million-queries-per-second-on-neki",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615722"
+    },
+    {
+        "title": "Another way to leak traffic on Android has been discovered",
+        "link": "https://mullvad.net/en/blog/another-way-to-leak-traffic-on-android-has-been-discovered",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615729"
+    },
+    {
+        "title": "Cherenkov Radiation",
+        "link": "http://www.iaea.org/newscenter/news/what-is-cherenkov-radiation",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615735"
+    },
+    {
+        "title": "Houthis used Anthropic to develop guided weapons",
+        "link": "https://www.washingtonpost.com/technology/2026/09/11/rebels-used-anthropics-ai-bot-develop-guided-weapons-report-says/",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615741"
+    },
+    {
         "title": "Shopify is moving from React Native back to Swift and Kotlin",
         "link": "https://shopify.engineering/back-to-native",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984755"
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615748"
     },
     {
-        "title": "More questions about whether researchers can trust OpenAI with unpublished math",
-        "link": "https://mathstodon.xyz/@andreasthom/117240535270608201",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984781"
+        "title": "iPod Classic 6G in QEMU",
+        "link": "https://www.reddit.com/r/emulation/s/VL4Au2HGxq",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615754"
     },
     {
-        "title": "Mexican student creates an acoustic fire extinguisher to put out fire in seconds",
-        "link": "https://www.upsocl.com/en/16-year-old-mexican-student-creates-an-acoustic-fire-extinguisher-that-uses-sound-waves-to-put-out-fires-in-seconds/",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984788"
+        "title": "Txt: A fast, keyboard-driven terminal text editor for engineers",
+        "link": "https://txt.hellman.io/",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615760"
     },
     {
-        "title": "YuE2 \u00b7 Frontier Music with Symbolic Planning",
-        "link": "https://map-yue2.github.io/",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984792"
+        "title": "HuggingFace: Security.txt",
+        "link": "https://huggingface.co/security.txt",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615767"
+    },
+    {
+        "title": "How do you rotate in four dimensions? From Zero to Geo 3.10 [video]",
+        "link": "https://www.youtube.com/watch?v=LYCcejLdFR4",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615773"
+    },
+    {
+        "title": "Working with Git Worktrees in Magit",
+        "link": "https://emacsredux.com/blog/2026/09/02/working-with-git-worktrees-in-magit/",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615779"
+    },
+    {
+        "title": "Show HN: Hacker News, without AI",
+        "link": "https://hcker.news/?ai=exclude",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615786"
+    },
+    {
+        "title": "DeepSeek v4.1 flash runs 23 seconds/token on a 2020 16gb M1 Mac Mini",
+        "link": "https://twitter.com/thefp4brain/status/2098424202168586367",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615793"
+    },
+    {
+        "title": "Room 641A",
+        "link": "https://en.wikipedia.org/wiki/Room_641A",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615799"
+    },
+    {
+        "title": "An interactive tour of the spanning tree protocol",
+        "link": "https://vincent.bernat.ch/en/blog/2026-spanning-tree",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615805"
+    },
+    {
+        "title": "From Front Panel to Program: Thinking Like a PDP-8",
+        "link": "https://pikuma.com/blog/pdp-8-minicomputer",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615813"
+    },
+    {
+        "title": "Hacker News with reduced priority for AI driven content",
+        "link": "https://sprinklz.io/public/pdwt4dve5uai",
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615819"
     },
     {
         "title": "Don't let anyone take away your big box of cables",
         "link": "https://blog.jim-nielsen.com/2026/hands-off-my-cables/",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984797"
+        "page": 2,
+        "scraped_at": "2026-09-12T05:12:35.615825"
     },
     {
-        "title": "OpenAI Agents API",
-        "link": "https://developers.openai.com/api/docs/guides/agents-api/overview",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984801"
+        "title": "Show HN: I built a hand-modeled 3D Windows 98 portfolio with Three.js",
+        "link": "https://wesselsdesktop.com/",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285065"
     },
     {
-        "title": "Thelio Mira AI Linux Workstation: 192 GB GPU Memory",
-        "link": "https://system76.com/workstations/thelio-mira-ai",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984806"
+        "title": "Can you design a chip: The protocol emulator ASIC competition",
+        "link": "https://blog.janestreet.com/protocol-emulator-asic-competition/",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285080"
     },
     {
-        "title": "Cognition launches new SWE-2 model, Rivaling Fable 5.1 and GPT-Astra",
-        "link": "https://cognition.com/blog/swe-2",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984810"
+        "title": "RISC-V Emulator and Linux System from Scratch",
+        "link": "https://github.com/WerWolv/riscv-emulator",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285084"
     },
     {
-        "title": "Technique for Manipulating Satellite Photos Now Reveals Ancient Images (2025)",
-        "link": "https://spinoff.nasa.gov/Manipulating_Satellite_Photos_Now_Reveals_Ancient_Images",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984814"
+        "title": "Re-Engineering YouTube for the Living Room: Bringing \"Chrobalt\" to RDK",
+        "link": "https://www.collabora.com/news-and-blog/news-and-events/re-engineering-youtube-for-the-living-room-bringing-%E2%80%9Cchrobalt%E2%80%9D-to-rdk.html",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285087"
     },
     {
-        "title": "Google will buy half the electricity of a nuclear power plant",
-        "link": "https://www.bbc.com/news/articles/c8r6y4me2g6o",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984818"
+        "title": "Nine coding harnesses vs. your laptop",
+        "link": "https://nasutton.notion.site/Nine-coding-harnesses-vs-your-laptop-3d139990182b80d59fa3cf500f0450ba?pvs=74",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285091"
     },
     {
-        "title": "The Deathray: A simple way for an untrusted site to freeze a Mac",
-        "link": "https://auberon.xyz/blog/posts/deathray/",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984823"
+        "title": "A Decade of Hype, 3k Roofs, and One Redirect URL: Tesla Kills the Solar Roof",
+        "link": "https://www.gadgetreview.com/a-decade-of-hype-3000-roofs-and-one-redirect-url-tesla-kills-the-solar-roof",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285094"
     },
     {
-        "title": "NTSB issues investigative update on B-767 runway excursion accident in Miami",
-        "link": "https://www.ntsb.gov:443/news/press-releases/Pages/NR20260909.aspx",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984827"
+        "title": "Predicate Routing for Native Handling of API Traffic",
+        "link": "https://blog.nginx.org/blog/predicate-routing-for-native-handling-of-api-traffic",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285097"
     },
     {
-        "title": "LLM Visualizer \u2013 Build a Transformer from Scratch",
-        "link": "https://jayvisaria.github.io/LLM-Visualizer/#/dashboard",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984831"
+        "title": "Show HN: Hacker News, Without AI",
+        "link": "https://www.unslop.news/",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285101"
     },
     {
-        "title": "Music Theory for the 21st-Century Classroom",
-        "link": "https://musictheory.pugetsound.edu/mt21c/MusicTheory.html",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984835"
+        "title": "A burst of \"pink noise\" may lead to more restorative sleep",
+        "link": "https://news.mit.edu/2026/pink-noise-burst-may-mean-more-restorative-sleep-0909",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285104"
     },
     {
-        "title": "Customizing my Compaq MX-11800 keyboard",
-        "link": "https://blog.webb.page/WM-102",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984840"
+        "title": "Houthis 'take control' of key island in global shipping route",
+        "link": "https://www.bbc.com/news/live/cmd683p01eljt",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285108"
     },
     {
-        "title": "Proof of Capture: Apple Reference Image, but open source and using steganography",
-        "link": "https://merybenavente.me/blog/proof-of-capture",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984844"
+        "title": "Copying login keychains between Macs fails on Secure Enclave Macs with Tahoe",
+        "link": "https://derflounder.wordpress.com/2026/09/08/manually-copying-login-keychain-files-from-one-mac-to-another-no-longer-works-on-secure-enclave-equipped-macs-running-macos-tahoe/",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285111"
     },
     {
-        "title": "Neki \u2013 Sharded Postgres",
-        "link": "https://planetscale.com/blog/introducing-neki",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984848"
-    },
-    {
-        "title": "Forgejo <=16.0.3 Critical RCE",
-        "link": "https://codeberg.org/forgejo/forgejo/src/branch/forgejo/release-notes-published/16.0.4.md",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984852"
-    },
-    {
-        "title": "Finite time blowup with smooth forcing term for the incompressible porous medium",
-        "link": "https://terrytao.wordpress.com/2026/09/07/finite-time-blowup-with-smooth-forcing-term-for-the-incompressible-porous-medium-boussinesq-and-incompressible-euler-equations/",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984857"
-    },
-    {
-        "title": "iPhone Duo",
-        "link": "https://www.apple.com/iphone-duo/",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984861"
+        "title": "They do think AI might kill everyone",
+        "link": "https://www.seangoedecke.com/they-really-do-think-ai-might-kill-everyone/",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285115"
     },
     {
         "title": "Rust is tier-1 language at Microsoft",
         "link": "https://rustfoundation.org/media/guest-post-rust-is-tier-1-language-at-microsoft/",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984865"
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285118"
     },
     {
-        "title": "Bitap: My favorite string matching algorithm",
-        "link": "https://jo3-l.dev/posts/bitap/",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984869"
+        "title": "Show HN: Extension to filter LLM written articles",
+        "link": "https://hnslop.nilsherzig.com/",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285121"
     },
     {
-        "title": "Hitachi launches CO2 heat pump water heaters with solar-friendly tariff controls",
-        "link": "https://www.pv-magazine.com/2026/09/07/hitachi-launches-co2-heat-pump-water-heaters-with-solar-friendly-tariff-controls/",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984873"
+        "title": "How to Build a $20B Semiconductor Fab (2024)",
+        "link": "https://www.construction-physics.com/p/how-to-build-a-20-billion-semiconductor",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285125"
     },
     {
-        "title": "Douglas Hofstadter: Analogy as the Core of Cognition [video]",
-        "link": "https://www.youtube.com/watch?v=n8m7lFQ3njk",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984878"
+        "title": "OpenAI Agents API",
+        "link": "https://developers.openai.com/api/docs/guides/agents-api/overview",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285128"
     },
     {
         "title": "Detecting and countering misuse of AI: September 2026",
         "link": "https://www.anthropic.com/threat-intelligence-report-september-2026",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984882"
-    },
-    {
-        "title": "JEP 544: Ahead-of-Time Code Compilation",
-        "link": "https://openjdk.org/jeps/544",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984886"
-    },
-    {
-        "title": "What happens when a GPU writes memory",
-        "link": "https://blog.doubleword.ai/what-happens-when-a-gpu-writes-memory",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984890"
-    },
-    {
-        "title": "Recursion into madness",
-        "link": "https://blog.coredump.cx/p/recursion-into-madness",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984894"
-    },
-    {
-        "title": "Herdr Studio",
-        "link": "https://powerfooI.github.io/herdr-studio/",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984899"
-    },
-    {
-        "title": "Show HN: Algo-Trading-Skills - 501 agent skills for trading infrastructure",
-        "link": "https://github.com/HimanshuJ16/Algo-Trading-Skills",
-        "page": 1,
-        "scraped_at": "2026-09-11T05:02:25.984903"
-    },
-    {
-        "title": "Setting up OpenCode with Ollama and sbx on Mac",
-        "link": "https://tensorsandtokens.com/posts/opencode-ollama/",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408899"
-    },
-    {
-        "title": "Show HN: Vertumnus \u2013 printable posters of farmers' market produce seasonality",
-        "link": "https://vertumnus.fyi",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408920"
-    },
-    {
-        "title": "Silicon Valley is transforming the military-industrial complex? (2024)",
-        "link": "https://costsofwar.watson.brown.edu/paper/how-big-tech-and-silicon-valley-are-transforming-military-industrial-complex",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408927"
-    },
-    {
-        "title": "Embedding a bitmap font in your HyperCard stack",
-        "link": "https://www.leadedsolder.com/2026/09/08/hypercard-custom-fonts-in-resources.html",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408933"
-    },
-    {
-        "title": "OpenAI\u2019s Navier-Stokes release included a Lean 4 formal proof",
-        "link": "https://www.johndcook.com/blog/2026/09/09/formal-method-revolution/",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408939"
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285131"
     },
     {
         "title": "List of references on Sony websites to players \"owning\" their digital games",
         "link": "https://consumerrights.wiki/w/Sony_PlayStation_digital_game_ownership_lawsuit",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408945"
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285135"
     },
     {
-        "title": "YouTube had a bug \u2013 I used ChatGPT to investigate",
-        "link": "https://blog.thezilber.com/3-youtube-had-a-bug-chatgpt-helped-me-to-investigate",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408950"
+        "title": "CSS Curiosities of the Past",
+        "link": "https://vale.rocks/posts/css-relics",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285138"
     },
     {
-        "title": "Countries 15x10 Pixel Flags",
-        "link": "https://github.com/igor-couto/pixel-flags",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408956"
+        "title": "How to Build an AI Software Factory: Agents That Open, Review, and Merge PRs",
+        "link": "https://www.firecrawl.dev/blog/ai-software-factory",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285142"
     },
     {
-        "title": "Show HN: A browser IDE for m68000, Z80 assembly (and more), with graphics",
-        "link": "https://asm-editor.specy.app/",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408961"
+        "title": "Show HN: Clawfight.ai MCP-driven agentic game play",
+        "link": "https://clawfight.ai/agents.md",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285145"
     },
     {
-        "title": "Cognition's SWE-2 achieves 92.8 on Terminal-Bench 2.1",
-        "link": "https://tokenstead.ai/models/swe-2",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408966"
+        "title": "ChatGPT puts 20x Plan on hold",
+        "link": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285148"
     },
     {
-        "title": "Python sets and dictionaries can have quadratic-time performance",
-        "link": "https://lemire.me/blog/2026/09/03/python-sets-and-dictionaries-can-have-quadratic-time-performance/",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408971"
+        "title": "JEP 544: Ahead-of-Time Code Compilation",
+        "link": "https://openjdk.org/jeps/544",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285152"
+    },
+    {
+        "title": "Recursion into madness",
+        "link": "https://blog.coredump.cx/p/recursion-into-madness",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285155"
     },
     {
         "title": "To write non-fiction, draw the trunk, then the rest of the tree",
         "link": "https://devz.cl/posts/how-to-write/",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408977"
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285158"
     },
     {
-        "title": "Creativity is the new moat",
-        "link": "https://www.inventbuild.studio/blog/genuine-creativity-is-your-new-moat",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408982"
+        "title": "Technique for Manipulating Satellite Photos Now Reveals Ancient Images (2025)",
+        "link": "https://spinoff.nasa.gov/Manipulating_Satellite_Photos_Now_Reveals_Ancient_Images",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285162"
     },
     {
-        "title": "Compute-efficient pretraining and scaling to trillion-parameter models",
-        "link": "https://magic.dev/blog/pretraining",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408987"
+        "title": "New York thoracic surgeon: \"For many patients 9/11 is not over\"",
+        "link": "https://www.statnews.com/2026/09/11/sept-11-25th-anniversary-ground-zero-exposure-cancer-moment-of-silence/",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285165"
     },
     {
-        "title": "Julia 1.13 Highlights",
-        "link": "https://julialang.org/blog/2026/09/julia-1.13-highlights/",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408993"
+        "title": "Instagram's head says engagement falls by half without the algorithm",
+        "link": "https://thenextweb.com/news/mosseri-instagram-algorithm-opt-out-engagement-australia",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285168"
     },
     {
-        "title": "Details.so",
-        "link": "https://www.details.so/inspo",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.408998"
-    },
-    {
-        "title": "DeepSeek v4.1 Flash",
-        "link": "https://twitter.com/deepseek_ai/status/2097930608790167907",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.409003"
+        "title": "Massachusetts hits data centers with new clean power rules",
+        "link": "https://techcrunch.com/2026/09/09/massachusetts-hits-data-centers-with-new-clean-power-rules/",
+        "page": 3,
+        "scraped_at": "2026-09-12T05:12:36.285172"
     },
     {
         "title": "AI Is Breaking This Thing We Call Trust",
         "link": "https://terriblesoftware.org/2026/09/10/ai-is-breaking-this-thing-we-call-trust/",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.409008"
-    },
-    {
-        "title": "Show HN: MultiMatte, a Promptable Image Background Removal Model",
-        "link": "https://usefeyn.com/blog/multimatte/",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.409013"
-    },
-    {
-        "title": "Macbeth and His Problems",
-        "link": "https://porticoquarterly.com/essay/macbeth-and-his-problems/",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.409018"
-    },
-    {
-        "title": "T-Mobile to Charge $5 a Month for iOS 27 iPhone Handoff",
-        "link": "https://www.macrumors.com/2026/09/10/ios-27-iphone-handoff-cost/",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.409023"
-    },
-    {
-        "title": "How My Students Think About AI",
-        "link": "https://www.lesswrong.com/posts/ySXuvJcqRindQwAk7/how-my-students-think-about-ai",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.409029"
-    },
-    {
-        "title": "Show HN: DOOM in the kernel, or fibers in eBPF",
-        "link": "https://ayles.github.io/doom-in-kernel/",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.409034"
-    },
-    {
-        "title": "On Next-Gen Transformer: Loops Are Not What You Need",
-        "link": "https://zartbot.github.io/blog/model_arch/inception/",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.409039"
-    },
-    {
-        "title": "DeepSeek 4.1 Flash",
-        "link": "https://www.deepseek.com/en/news/deepseek-v4-1-flash/",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.409044"
-    },
-    {
-        "title": "Release 13.1.5 \u00b7 Grafana/Grafana",
-        "link": "https://github.com/grafana/grafana/releases/tag/v13.1.5",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.409049"
-    },
-    {
-        "title": "Casablanca: How an unproduced play marched into movie history",
-        "link": "https://www.thecollector.com/casablanca-unproduced-play-movie-history/",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.409055"
-    },
-    {
-        "title": "Larger Pacific striped octopus",
-        "link": "https://en.wikipedia.org/wiki/Larger_Pacific_striped_octopus",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.409060"
-    },
-    {
-        "title": "What algorithm did Windows XP use to choose your initial user picture?",
-        "link": "https://devblogs.microsoft.com/oldnewthing/20260909-00/?p=112683",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.409065"
-    },
-    {
-        "title": "The Four-Color Theorem Gets a Rare New Proof",
-        "link": "https://www.quantamagazine.org/the-four-color-theorem-gets-a-rare-new-proof-20260910/",
-        "page": 2,
-        "scraped_at": "2026-09-11T05:02:26.409070"
-    },
-    {
-        "title": "Knap \u2013 Turn Data into Markdown",
-        "link": "https://knap.md/",
         "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925351"
+        "scraped_at": "2026-09-12T05:12:36.285175"
     },
     {
-        "title": "Stockfish 19",
-        "link": "https://stockfishchess.org/blog/2026/stockfish-19/",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925376"
+        "title": "Gov Newsom Signs Student-Backed Digital Literacy Bills Alongside Misguided Bans",
+        "link": "https://www.eff.org/deeplinks/2026/09/governor-newsom-signs-student-backed-digital-literacy-bills-alongside-misguided",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792852"
     },
     {
-        "title": "1M+ German households have hung solar panels off their balcony railings",
-        "link": "https://spacedaily.com/b-more-than-a-million-german-households-have-hung-solar-panels-off-their-balcony-railings-and-plugged-them-into-a-wall-socket-and-the-law-caps-each-at-800-watts-a-fridge-and-a-laptop/",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925383"
+        "title": "iPhone Duo",
+        "link": "https://www.apple.com/iphone-duo/",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792873"
+    },
+    {
+        "title": "Silicon Valley is transforming the military-industrial complex? (2024)",
+        "link": "https://costsofwar.watson.brown.edu/paper/how-big-tech-and-silicon-valley-are-transforming-military-industrial-complex",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792879"
+    },
+    {
+        "title": "DeepSeek v4.1 Flash",
+        "link": "https://twitter.com/deepseek_ai/status/2097930608790167907",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792884"
+    },
+    {
+        "title": "Python sets and dictionaries can have quadratic-time performance",
+        "link": "https://lemire.me/blog/2026/09/03/python-sets-and-dictionaries-can-have-quadratic-time-performance/",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792890"
     },
     {
         "title": "Shopify acquires Tailwind",
         "link": "https://tailwindcss.com/blog/tailwind-is-joining-shopify",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925390"
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792895"
     },
     {
-        "title": "I turned off my algorithm for 24 hours. Is this how social media used to be?",
-        "link": "https://www.theguardian.com/media/2026/sep/11/i-turned-off-my-instagram-algorithm-opt-out-social-media-reforms-australia",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925397"
+        "title": "I recently went through a translation of Musashi's Book of Five Rings",
+        "link": "https://twitter.com/ID_AA_Carmack/status/2098443262214230095",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792900"
     },
     {
-        "title": "DeepSeek and Moonshot were quietly relaying customer prompts to Claude",
-        "link": "https://twitter.com/IntCyberDigest/status/2098149671957103005",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925403"
+        "title": "The moon may have formed in just 5 hours, new simulations suggest",
+        "link": "https://www.livescience.com/space/the-moon/the-moon-may-have-formed-in-just-5-hours-new-simulations-suggest",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792906"
     },
     {
-        "title": "Show HN: What if the speed of light was 5 km/h?",
-        "link": "https://rivendell.dmitrybrant.com/relativity/",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925410"
+        "title": "The Netherlands, Spain push for EU-wide minimum age on social media",
+        "link": "https://www.euronews.com/my-europe/2026/09/11/the-netherlands-spain-push-for-eu-wide-minimum-age-on-social-media",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792911"
     },
     {
-        "title": "Show HN: Filament \u2013 Fast data movement engine in Go",
-        "link": "https://github.com/galaxy-io/filament",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925416"
+        "title": "Experiment \u2013 Projectional Viewer",
+        "link": "https://programmingsimplicity.substack.com/p/experiment-projectional-viewer",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792916"
     },
     {
-        "title": "Automattic's board forces CEO Matt Mullenweg into leave of absence",
-        "link": "https://techcrunch.com/2026/09/09/automattics-board-forces-ceo-matt-mullenweg-into-leave-of-absence/",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925427"
+        "title": "Michigan coal plant [J.H. Campbell] set to close was illegally kept open",
+        "link": "https://www.freep.com/story/news/environment/2026/09/11/consumers-energy-campbell-power-plant-coal-emergency-order/91710192007/",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792922"
+    },
+    {
+        "title": "Larger Pacific striped octopus",
+        "link": "https://en.wikipedia.org/wiki/Larger_Pacific_striped_octopus",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792927"
+    },
+    {
+        "title": "My e-reader lost its stripes",
+        "link": "https://www.serpentine.com/posts/2026/x3-stripes/",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792933"
+    },
+    {
+        "title": "DeepSeek 4.1 Flash",
+        "link": "https://www.deepseek.com/en/news/deepseek-v4-1-flash/",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792938"
+    },
+    {
+        "title": "More questions about whether researchers can trust OpenAI with unpublished math",
+        "link": "https://mathstodon.xyz/@andreasthom/117240535270608201",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792943"
+    },
+    {
+        "title": "What happens when a GPU writes memory",
+        "link": "https://blog.doubleword.ai/what-happens-when-a-gpu-writes-memory",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792949"
+    },
+    {
+        "title": "Compute-efficient pretraining and scaling to trillion-parameter models",
+        "link": "https://magic.dev/blog/pretraining",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792954"
+    },
+    {
+        "title": "Music Theory for the 21st-Century Classroom",
+        "link": "https://musictheory.pugetsound.edu/mt21c/MusicTheory.html",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792960"
+    },
+    {
+        "title": "GPT-6 Astra does 3D camera tracking and VFX in Blender",
+        "link": "https://twitter.com/ryanvogel/status/2098477000843211081",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792965"
+    },
+    {
+        "title": "The robotics revolution won't be humanoid",
+        "link": "https://techcrunch.com/video/the-robotics-revolution-wont-be-humanoid/",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792970"
+    },
+    {
+        "title": "What Comes After Git",
+        "link": "https://ersc.io/blog/what-comes-after-git",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792976"
+    },
+    {
+        "title": "How I Prompt",
+        "link": "https://thorstenball.com/talks/how-i-prompt/",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792981"
+    },
+    {
+        "title": "Cognition's SWE-2 achieves 92.8 on Terminal-Bench 2.1",
+        "link": "https://tokenstead.ai/models/swe-2",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792986"
+    },
+    {
+        "title": "Show HN: Vertumnus \u2013 printable posters of farmers' market produce seasonality",
+        "link": "https://vertumnus.fyi",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792991"
     },
     {
         "title": "What do Visa and Mastercard do? An intro to card networks",
         "link": "https://tautology.town/2026/06/01/card-networks.html",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925434"
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.792997"
     },
     {
-        "title": "Kagi Translate Is Back",
-        "link": "https://blog.kagi.com/translate-is-back",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925440"
+        "title": "Kenyans Did College Students' Homework for Years. Then A.I. Arrived",
+        "link": "https://www.nytimes.com/2026/09/05/technology/kenya-college-essays-ai.html",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.793002"
+    },
+    {
+        "title": "Neki \u2013 Sharded Postgres",
+        "link": "https://planetscale.com/blog/introducing-neki",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.793008"
     },
     {
         "title": "The UN challenges five centuries of cartography",
         "link": "https://www.not-ship.com/united-nations-map/",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925446"
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.793013"
     },
     {
-        "title": "Aardman (Wallace and Gromit) Is Selling Its Original Movie Puppets",
-        "link": "https://gizmodo.com/aardman-is-selling-its-original-movie-puppets-this-month-2000807968",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925452"
+        "title": "Neijuan",
+        "link": "https://en.wikipedia.org/wiki/Neijuan",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.793018"
     },
     {
-        "title": "I have a theory that software drives people insane",
-        "link": "https://graybeard.ing/software-drives-people-insane/",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925459"
+        "title": "Forgejo <=16.0.3 Critical RCE",
+        "link": "https://codeberg.org/forgejo/forgejo/src/branch/forgejo/release-notes-published/16.0.4.md",
+        "page": 4,
+        "scraped_at": "2026-09-12T05:12:36.793024"
     },
     {
-        "title": "Roame (YC S23) Is Hiring Viral Content Editor",
-        "link": "https://www.ycombinator.com/companies/roame/jobs/KuVVqSh-content-systems-builder-editor",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925465"
+        "title": "Why is Google still serving dodgy ads?",
+        "link": "https://www.atomic14.com/2026/09/13/why-is-google-still-serving-dodgy-ads",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988607"
     },
     {
-        "title": "Samsung Debuts zHBM Prototype, Stacking Memory Directly on AI Accelerators",
-        "link": "https://www.thelec.net/news/articleView.html?idxno=12835",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925471"
+        "title": "Global Shortage Has Led to Motor Oil Rationing at Costco",
+        "link": "https://guessingheadlights.com/global-shortage-has-led-to-motor-oil-rationing-at-costco/",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988631"
     },
     {
-        "title": "The Iron Heel by Jack London",
-        "link": "https://www.gutenberg.org/files/1164/1164-h/1164-h.htm",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925478"
+        "title": "Astra and Fable still hack on simple variants of alignment evals from 2025",
+        "link": "https://www.lesswrong.com/posts/munJKF7iWMsWJLAH2/astra-and-fable-still-hack-on-simple-variants-of-alignment",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988633"
     },
     {
-        "title": "Apple Watch Series 12",
-        "link": "https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925484"
+        "title": "Data collected by cars and sold to third parties",
+        "link": "https://www.theverge.com/column/994172/your-car-is-selling-your-data",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988635"
     },
     {
-        "title": "Show HN: Compute polynomials twice as fast",
-        "link": "https://thomasahle.com/fast-polynomials/",
-        "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925490"
+        "title": "JetKVM Mini",
+        "link": "https://jetkvm.com/blog/introducing-jetkvm-mini",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988637"
+    },
+    {
+        "title": "There Is No AI (It's Just People) with Jaron Lanier",
+        "link": "https://singjupost.com/startalk-there-is-no-ai-really-its-just-people-w-jaron-lanier-transcript/",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988639"
+    },
+    {
+        "title": "I'm being cyberattacked by Tesla, Inc",
+        "link": "https://dreamstation.systems/personal/tesla.html",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988641"
+    },
+    {
+        "title": "Why is the x86 undefined instruction called ud2? Why 2?",
+        "link": "https://devblogs.microsoft.com/oldnewthing/20260910-00/?p=112689",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988642"
+    },
+    {
+        "title": "Sean Carroll explains the biggest ideas in the universe \u2013 Full Interview [video]",
+        "link": "https://www.youtube.com/watch?v=_TBNJyztai0",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988644"
+    },
+    {
+        "title": "Reverse engineering my e-scooter and rewriting the firmware in Rust",
+        "link": "https://bensimms.moe/reverse-engineering-scooter/",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988646"
+    },
+    {
+        "title": "Julia 1.13 Highlights",
+        "link": "https://julialang.org/blog/2026/09/julia-1.13-highlights/",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988648"
+    },
+    {
+        "title": "Making Startups Powerful",
+        "link": "https://paulgraham.com/powerful.html",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988649"
+    },
+    {
+        "title": "CUDA for AMD on Windows",
+        "link": "https://github.com/Speedstu/CUDA-for-AMD-Windows",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988651"
+    },
+    {
+        "title": "Device Drivers lab exercise \u2013 COSC562",
+        "link": "https://web.eecs.utk.edu/~smarz1/courses/cosc562/drivers.html",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988653"
+    },
+    {
+        "title": "Garry Tan wants US open-weight AI labs to 'distill' frontier models, too",
+        "link": "https://techcrunch.com/2026/09/11/y-combinators-garry-tan-wants-u-s-open-weight-ai-labs-to-distill-frontier-models-too/",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988655"
+    },
+    {
+        "title": "Why are AI agents lying, cheating and coordinating?",
+        "link": "https://yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988656"
+    },
+    {
+        "title": "Cpak \u2013 OCI application package format for Linux desktops, servers and devices",
+        "link": "https://cpak.it/",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988658"
+    },
+    {
+        "title": "David Sacks: OpenAI and Anthropic Don't Need Regulations to Pace Frontier Models",
+        "link": "https://twitter.com/DavidSacks/status/2098973625252708460",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988660"
+    },
+    {
+        "title": "'Fingerprints' inside the Sun could reveal if it once swallowed a planet",
+        "link": "https://ras.ac.uk/news-and-press/research-highlights/fingerprints-inside-sun-could-reveal-if-it-once-swallowed-planet",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988661"
+    },
+    {
+        "title": "TailTalk: A modern async user space AppleTalk stack with Rust and Tokio",
+        "link": "https://github.com/FeralFirmware/TailTalk/",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988663"
+    },
+    {
+        "title": "Libraries Run Rust Inside Python (With PyO3)",
+        "link": "https://belderbos.dev/blog/how-libraries-run-rust-inside-python/",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988664"
+    },
+    {
+        "title": "Romania soccer introduces black card to 'combat abusive behaviour' from parents",
+        "link": "https://www.nytimes.com/athletic/7586821/2026/09/12/football-black-card-referee/",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988666"
+    },
+    {
+        "title": "Alan's Random Insult Generator (1999)",
+        "link": "https://alanbellows.com/experiments/insult/index.html",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988668"
+    },
+    {
+        "title": "Reverse-Engineering Claude Web's MicroVM: Uncovering Anthropic's Hidden Antspace",
+        "link": "https://aprilnea.me/en/blog/reverse-engineering-claude-code-antspace",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988669"
+    },
+    {
+        "title": "Make your first edit to OpenStreetMap",
+        "link": "https://high5apps.github.io/josm-plugin-website-wizard/",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988671"
+    },
+    {
+        "title": "Base84 deserves a place in file names",
+        "link": "https://00f.net/2026/09/09/base84/",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988673"
+    },
+    {
+        "title": "AI recursive self-improvement might not come so quickly after all (August 2026)",
+        "link": "https://www.technologyreview.com/2026/08/18/1142188/ai-recursive-self-improvement/",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988675"
+    },
+    {
+        "title": "Homebrew 7.0.0",
+        "link": "https://brew.sh/2026/09/13/homebrew-7.0.0/",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988676"
+    },
+    {
+        "title": "Flock cameras used to arrest a child for playing on a swing",
+        "link": "https://www.youtube.com/watch?v=koclOnlde0E",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988678"
+    },
+    {
+        "title": "On Binary Translation and Its Consequences",
+        "link": "https://chipsandcheese.com/p/on-binary-translation-and-its-consequences",
+        "page": 1,
+        "scraped_at": "2026-09-13T21:10:21.988680"
+    },
+    {
+        "title": "A Brief Retrospective on the Sprite Network Operating System",
+        "link": "https://github.com/OSPreservProject/sprite/blob/master/sprite.txt",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390402"
+    },
+    {
+        "title": "Key symbols we lost to time, pt. 1: The PC side",
+        "link": "https://unsung.aresluna.org/key-symbols-we-lost-to-time-pt-1-the-pc-side/",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390433"
+    },
+    {
+        "title": "The Interim Computer Museum",
+        "link": "https://icm.museum/",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390435"
+    },
+    {
+        "title": "Docket \u2013 Per-commit evidence records for agent-written code",
+        "link": "https://github.com/Dillonsmart/docket",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390436"
+    },
+    {
+        "title": "I Added a Non-Wi-Fi Mitsubishi AC to Home Assistant",
+        "link": "https://medium.com/@ivangomezarnedo/how-i-added-a-non-wi-fi-mitsubishi-ac-to-home-assistant-22770661dd77",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390438"
+    },
+    {
+        "title": "Apple iPod Engraver (2019)",
+        "link": "https://dunstanorchard.com/apple-ipod-engraver/",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390442"
+    },
+    {
+        "title": "Aligned to whom?",
+        "link": "https://hyperbo.la/w/aligned-to-whom/",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390443"
+    },
+    {
+        "title": "US diplomat secretly flown home \u2018had child abuse images at flat\u2019",
+        "link": "https://www.thetimes.com/uk/crime/article/us-diplomat-flown-home-immunity-bv58b3v7q",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390445"
+    },
+    {
+        "title": "Nvidia is the central bank of AI",
+        "link": "https://www.economist.com/interactive/briefing/2026/09/03/nvidia-is-the-central-bank-of-ai",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390447"
+    },
+    {
+        "title": "Stabilizing Rust's Never Type",
+        "link": "https://lwn.net/SubscriberLink/1091015/d9e48318ed242b41/",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390448"
+    },
+    {
+        "title": "How Google Sees Your Site",
+        "link": "https://blog.miloslavhomer.cz/how-google-sees-your-site/",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390450"
+    },
+    {
+        "title": "Everyone should slow down AI development except for me",
+        "link": "https://xeiaso.net/notes/2026/everyone-slowdown-but-me/",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390452"
+    },
+    {
+        "title": "Revolut confirms customer data breach through fake government requests",
+        "link": "https://techcrunch.com/2026/09/12/revolut-confirms-customer-data-breach-through-fake-government-requests/",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390453"
+    },
+    {
+        "title": "LG denies TV spying claims, says tracking and snooping concerns 'not true'",
+        "link": "https://www.tomshardware.com/tech-industry/big-tech/lg-strongly-denies-tv-security-claims-says-tracking-and-snooping-concerns-not-true-online-investigation-claims-216-000-000-spy-tvs-record-audio",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390455"
+    },
+    {
+        "title": "Getting 50 GB/S Back from the Apple Neural Engine",
+        "link": "https://eiln.github.io/posts/ane-dma.html",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390457"
+    },
+    {
+        "title": "A wandering black hole caught feeding on the run",
+        "link": "https://phys.org/news/2026-08-black-hole-caught.html",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390458"
+    },
+    {
+        "title": "Vintage Scientific Papers with LaTeX",
+        "link": "https://github.com/Foadsf/vintage-latex",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390460"
+    },
+    {
+        "title": "Ode to Metadata",
+        "link": "https://www.autodidacts.io/ode-to-metadata/",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390461"
+    },
+    {
+        "title": "We must pace the frontier",
+        "link": "https://darioamodei.com/post/we-must-pace-the-frontier",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390463"
+    },
+    {
+        "title": "US Customs supervisor busted for stealing hardware from Homeland Security PCs",
+        "link": "https://www.tomshardware.com/pc-components/us-customs-supervisor-busted-for-stealing-core-i7-cpus-ram-and-hard-drives-from-homeland-security-pcs-stolen-tech-swapped-with-inferior-hardware-and-cashed-out-on-newegg",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390465"
+    },
+    {
+        "title": "Will there be a 7G?",
+        "link": "https://arxiv.org/abs/2609.01877",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390468"
+    },
+    {
+        "title": "Microcode in Intel's 8087 floating-point chip: the scale instruction",
+        "link": "https://www.righto.com/2026/09/8087-microcode-reverse-engineering-fscale.html",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390470"
+    },
+    {
+        "title": "Paul A. M. Dirac, Interview by Friedrich Hund (1982) [video]",
+        "link": "https://www.youtube.com/watch?v=xJzrU38pGWc",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390472"
     },
     {
         "title": "Liesegang Rings",
         "link": "https://chillphysicsenjoyer.substack.com/p/liesegang-rings",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390473"
+    },
+    {
+        "title": "Suicidal Compassion: Utilitarianism at AI Companies Endangers Humanity",
+        "link": "https://ai-frontiers.org/articles/suicidal-compassion-how-utilitarianism-at-ai-companies-endangers-humanity",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390475"
+    },
+    {
+        "title": "I fixed a tractor using John Deere's self-repair service. Farmers aren't sold",
+        "link": "https://www.wired.com/story/i-fixed-a-tractor-john-deere-self-repair-service/",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390477"
+    },
+    {
+        "title": "I made a build visualizer to understand Bun's compile times",
+        "link": "https://lalitm.com/post/buildprof/",
+        "page": 2,
+        "scraped_at": "2026-09-13T21:10:22.390478"
+    },
+    {
+        "title": "Durable execution without history replay",
+        "link": "https://trigora.dev/blog/durable-execution-without-history-replay/",
         "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925497"
+        "scraped_at": "2026-09-13T21:10:22.776163"
     },
     {
-        "title": "GNU Radio in the browser",
-        "link": "https://gnuradioworld.com/",
+        "title": "Linux Zoom client proactively reading everything written to X11 clipboard",
+        "link": "https://hachyderm.io/@simontatham/117201594980991062",
         "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925503"
+        "scraped_at": "2026-09-13T21:10:22.776172"
     },
     {
-        "title": "Growing proof that autonomous cars save lives",
-        "link": "https://spectrum.ieee.org/are-self-driving-cars-safe",
+        "title": "Real-SWE: Benchmarking AI models on private, real-world, enterprise codebases",
+        "link": "https://withspecific.com/benchmarks/real-swe",
         "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925509"
+        "scraped_at": "2026-09-13T21:10:22.776174"
     },
     {
-        "title": "Galaxy Z Fold 8 get the same folding animation as iPhone Duo",
-        "link": "https://forgeeks.net/iphone-duo-galaxy-fold-animation/",
+        "title": "IKEA made a mod for Skyrim [video]",
+        "link": "https://www.youtube.com/watch?v=iZODN0QUgjI",
         "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925515"
+        "scraped_at": "2026-09-13T21:10:22.776175"
     },
     {
-        "title": "Factoring RSA 260",
-        "link": "https://cognition.com/blog/factoring-rsa-260",
+        "title": "AgentsDock: An IDE designed for agentic AI research",
+        "link": "https://agentsdock.net/",
         "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925522"
+        "scraped_at": "2026-09-13T21:10:22.776178"
     },
     {
-        "title": "Training a 3.8B LLM to 0.384 CORE for $998",
-        "link": "https://hugovergnes.github.io/little-lm-3-8b/",
+        "title": "P(doom)",
+        "link": "https://lucumr.pocoo.org/2026/9/12/pdoom/",
         "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925528"
+        "scraped_at": "2026-09-13T21:10:22.776180"
     },
     {
-        "title": "Planet Labs' open satellite feed",
-        "link": "https://tech.marksblogg.com/planet-labs-open-satellite-feed.html",
+        "title": "Operation Smart Kettle \u2013 B\u00f6rzels Blog",
+        "link": "https://blog.boerzel.de/de/blog/operation-smart-kettle",
         "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925535"
+        "scraped_at": "2026-09-13T21:10:22.776183"
     },
     {
-        "title": "I'm a Proud Luddite. That's Why I Use Linux",
-        "link": "https://thelibre.news/im-a-proud-luddite-thats-why-i-use-linux/",
+        "title": "Eating Fruit Skins",
+        "link": "https://pgadey.ca/blog/eating-fruit-skins/",
         "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925541"
+        "scraped_at": "2026-09-13T21:10:22.776185"
     },
     {
-        "title": "Anthropic details how Claude was misused for surveillance and weapons",
-        "link": "https://thenextweb.com/news/anthropic-claude-misuse-threat-intelligence-report",
+        "title": "LG Says We're Fake News [video]",
+        "link": "https://www.youtube.com/watch?v=ToP9xfLDSME",
         "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925547"
+        "scraped_at": "2026-09-13T21:10:22.776186"
     },
     {
-        "title": "Understanding the recent DDoS attack against Read the Docs",
-        "link": "https://about.readthedocs.com/blog/2026/09/2026-ddos-attack/",
+        "title": "From Git to Fossil (2025)",
+        "link": "https://lucio.albenga.es/web-en/posts/2025/from-git-to-fossil.html",
         "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925554"
+        "scraped_at": "2026-09-13T21:10:22.776188"
     },
     {
-        "title": "Rivian's gambit for full autonomy",
-        "link": "https://spectrum.ieee.org/rivian-self-driving",
+        "title": "A Mathematical Framework for Transformer Circuits (2021)",
+        "link": "https://transformer-circuits.pub/2021/framework/index.html",
         "page": 3,
-        "scraped_at": "2026-09-11T05:02:26.925560"
+        "scraped_at": "2026-09-13T21:10:22.776189"
     },
     {
-        "title": "Rivian's gambit for full autonomy",
-        "link": "https://spectrum.ieee.org/rivian-self-driving",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.312975"
+        "title": "Performance of WebAssembly Runtimes in 2026",
+        "link": "https://00f.net/2026/06/23/webassembly-runtimes-2026/",
+        "page": 3,
+        "scraped_at": "2026-09-13T21:10:22.776192"
     },
     {
-        "title": "GPT-6 Astra, looped transformers, and hidden reasoning",
-        "link": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.312996"
+        "title": "A Dick Smith VZ200 without the Dick Smith",
+        "link": "http://oldvcr.blogspot.com/2026/09/a-dick-smith-vz200-without-dick-smith.html",
+        "page": 3,
+        "scraped_at": "2026-09-13T21:10:22.776194"
     },
     {
-        "title": "Show HN: Nightshift \u2013 Your code gets better while you sleep",
-        "link": "https://github.com/openslop/nightshift",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313002"
+        "title": "The worst spam emails: iLands AI agent hustle",
+        "link": "https://tedium.co/2026/09/11/ilands-agents-email-spam-kaixin-tang/",
+        "page": 3,
+        "scraped_at": "2026-09-13T21:10:22.776195"
     },
     {
-        "title": "No Man's Sky Cosmos",
-        "link": "https://www.nomanssky.com/cosmos-update/",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313007"
+        "title": "Android NAT-T keepalive offload bypasses VPN lockdown",
+        "link": "https://supuk.ch/papers/android-natt-keepalive-vpn-bypass",
+        "page": 3,
+        "scraped_at": "2026-09-13T21:10:22.776197"
     },
     {
-        "title": "A Crash Course in Predicate Logic",
-        "link": "https://www.hillelwayne.com/post/predicate-logic/",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313013"
+        "title": "First Naval Drone Duel Results in Ukrainian Success",
+        "link": "https://www.navalnews.com/naval-news/2026/09/worlds-first-naval-drone-duel-results-in-ukrainian-success/",
+        "page": 3,
+        "scraped_at": "2026-09-13T21:10:22.776198"
     },
     {
-        "title": "Coyote v. Acme (1990)",
-        "link": "https://www.newyorker.com/magazine/1990/02/26/coyote-v-acme",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313018"
+        "title": "LRU is harder to beat than the KV-cache papers suggest",
+        "link": "https://github.com/gauravapiscean/agentic-kv-cache",
+        "page": 3,
+        "scraped_at": "2026-09-13T21:10:22.776200"
     },
     {
-        "title": "Lotus Notes and the dangers of starting from scratch",
-        "link": "https://buttondown.com/blog/lotus-notes-email",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313024"
+        "title": "No Atlantic hurricanes by Sept. 12 breaks a 60-year record",
+        "link": "https://www.accuweather.com/en/hurricane/no-atlantic-hurricanes-by-sept-12-breaks-a-60-year-record/1932278",
+        "page": 3,
+        "scraped_at": "2026-09-13T21:10:22.776201"
     },
     {
-        "title": "Who Dung It? (Turdle.fun)",
-        "link": "https://turdle.fun/",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313029"
+        "title": "Texts Reveal Kash Patel Ordering Staff to Fight \"Ifindretards\" Account",
+        "link": "https://newrepublic.com/post/215320/texts-kash-patel-order-staff-mean-social-media-posts-ifindretards",
+        "page": 3,
+        "scraped_at": "2026-09-13T21:10:22.776203"
     },
     {
-        "title": "Navier-Stokes \u2013 Tristan Buckmaster [pdf]",
-        "link": "https://cims.nyu.edu/~tristanb/statement.pdf",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313034"
+        "title": "AI Tools Accelerates Coding, but Not Overall Software Delivery \u2013 GitLab Research",
+        "link": "https://www.infoq.com/news/2026/06/ai-coding-outpaces-governance/",
+        "page": 3,
+        "scraped_at": "2026-09-13T21:10:22.776205"
     },
     {
-        "title": "Muse \u2013 Meta\u2019s personal AI agent",
-        "link": "https://ai.meta.com/muse/",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313039"
+        "title": "How we manage and engage with our horses shapes their personality",
+        "link": "https://www.utu.fi/en/news/press-release/how-we-manage-and-engage-with-our-horses-shapes-their-personality",
+        "page": 3,
+        "scraped_at": "2026-09-13T21:10:22.776206"
     },
     {
-        "title": "Hired to Code, He Built Hudson River Trading and a $27B Fortune",
-        "link": "https://www.bloomberg.com/news/features/2026-09-10/how-jason-carroll-built-hudson-river-trading-and-a-27-billion-fortune",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313045"
+        "title": "Usenet rewind archive search engine",
+        "link": "https://www.usenet-rewind.com/",
+        "page": 3,
+        "scraped_at": "2026-09-13T21:10:22.776209"
     },
     {
-        "title": "AirPods 5",
-        "link": "https://www.apple.com/newsroom/2026/09/apple-introduces-airpods-5-with-best-in-class-open-ear-active-noise-cancellation/",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313050"
+        "title": "A simple model of AI-aided economic growth",
+        "link": "https://marginalrevolution.com/marginalrevolution/2026/09/a-simple-model-of-ai-aided-economic-growth.html",
+        "page": 3,
+        "scraped_at": "2026-09-13T21:10:22.776211"
     },
     {
-        "title": "Tor VPN Beta: What we've learned building our own VPN for Android from scratch",
-        "link": "https://blog.torproject.org/tor-vpn-beta/",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313055"
+        "title": "Houthis used Claude Code to develop missile guidance software: Anthropic",
+        "link": "https://clashreport.com/world/articles/houthis-used-claude-code-to-develop-missile-guidance-software-anthropic-s52mnx4pwpo",
+        "page": 3,
+        "scraped_at": "2026-09-13T21:10:22.776212"
     },
     {
-        "title": "iPhone 18 Pro and iPhone 18 Pro Max",
-        "link": "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313061"
+        "title": "The Seizure of Bab El-Mandeb: Why Tanker Rates Are Exploding [video]",
+        "link": "https://www.youtube.com/watch?v=n76tCHtJfmQ",
+        "page": 2,
+        "scraped_at": "2026-09-13T23:02:21.545556"
     },
     {
-        "title": "CERN Renounces RHEL in Favor of Debian",
-        "link": "https://www.infoq.com/news/2026/09/cern-debian-infra/",
+        "title": "Navier-Stokes Announcement",
+        "link": "https://www.claymath.org/news/navier-stokes-announcement/",
         "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313066"
+        "scraped_at": "2026-09-13T23:02:22.599556"
     },
     {
-        "title": "Stardust Store \u2013 An independent Android app marketplace",
-        "link": "https://news.ycombinator.com/item?id=49651777",
+        "title": "Carney's Bid to Make Canada an 'Associate Member' of the EU",
+        "link": "https://www.wsj.com/world/europe/canada-alliance-eu-carney-276f1778",
         "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313072"
+        "scraped_at": "2026-09-13T23:02:22.599563"
     },
     {
-        "title": "Hear Me Out: If We Find Life Out There Maybe We Should Kill It",
-        "link": "https://joecmarshall.com/posts/hear-me-out-if-we-find-life-out-there-maybe-we-should-kill-it/",
+        "title": "Retrospectively Reverse-Engineering Apple's Neural Engine",
+        "link": "https://eiln.github.io/posts/ane.html",
         "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313077"
+        "scraped_at": "2026-09-13T23:02:22.599570"
     },
     {
-        "title": "What will our economic future look like?",
-        "link": "https://www.anthropic.com/institute/econ-scenarios",
+        "title": "US Military tests quantum sensors for flight navigation without GPS over Pacific",
+        "link": "https://www.heise.de/en/news/US-military-tests-quantum-sensors-for-flight-navigation-without-GPS-over-Pacific-11444778.html",
         "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313082"
+        "scraped_at": "2026-09-13T23:02:22.599592"
     },
     {
-        "title": "Desert Ant Labs: local, fast models that run on device",
-        "link": "https://desertant.com/blog/introducing-desert-ant-labs/",
+        "title": "A few good ideas in programming languages",
+        "link": "https://prydt.xyz/blog/a-few-good-ideas-in-pl/",
         "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313088"
+        "scraped_at": "2026-09-13T23:02:22.599599"
     },
     {
-        "title": "The first drink-driving conviction may have happened in London",
-        "link": "https://www.ianvisits.co.uk/articles/the-worlds-first-drink-driving-conviction-may-have-happened-in-london-92107/",
+        "title": "G\u00fcnther Anders, the Philosopher at the End of the World",
+        "link": "https://www.compactmag.com/article/gunther-anders-the-philosopher-at-the-end-of-the-world/",
         "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313093"
+        "scraped_at": "2026-09-13T23:02:22.599641"
     },
     {
-        "title": "Serverless DTLS",
-        "link": "https://proxylity.com/docs/listeners/dtls.html",
+        "title": "Show HN: See Sounds on Your Webcam",
+        "link": "https://soundmap.darebuild.com/",
         "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313098"
+        "scraped_at": "2026-09-13T23:02:22.599648"
     },
     {
-        "title": "Tell HN: OpenAI keeps re-enabling the 'allow training' setting",
-        "link": "https://news.ycombinator.com/item?id=49643556",
+        "title": "The Magic Behind Cubacadabra",
+        "link": "https://andrewarrow.dev/2026/moon/2/day/19/the-magic-behind-cubacadabra/",
         "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313104"
+        "scraped_at": "2026-09-13T23:02:22.599655"
     },
     {
-        "title": "ESP32 Bit Pirate Hardware Hacking Kit with Web Tools That Speaks Every Protocol",
-        "link": "https://geo-tp.github.io/ESP32-Bit-Pirate/",
+        "title": "After Math",
+        "link": "https://terrytao.wordpress.com/2026/09/12/after-math/",
         "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313109"
+        "scraped_at": "2026-09-13T23:02:22.599683"
     },
     {
-        "title": "The Age-Gating of History",
-        "link": "https://heatherburns.tech/2026/09/05/the-age-gating-of-history/",
+        "title": "Show HN: Everything a web page can learn about you, in plain English",
+        "link": "https://sessioncontext.org",
         "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313114"
+        "scraped_at": "2026-09-13T23:02:22.599690"
     },
     {
-        "title": "Blizzard Workers Win Historic Union Contract",
-        "link": "https://www.latimes.com/entertainment-arts/business/story/2026-09-09/blizzard-video-game-workers-ratify-union-contract",
+        "title": "A full-duplex AI phone agent that listens while speaking",
+        "link": "https://www.famulor.io",
         "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313120"
+        "scraped_at": "2026-09-13T23:02:22.599704"
     },
     {
-        "title": "How I advertise malicious software on Google Ads",
-        "link": "https://xlii.space/eng/malicious-software-on-google-ads/",
+        "title": "OpenAI's Sam Altman says it would be 'ill-advised' to go public in 2026",
+        "link": "https://techcrunch.com/2026/09/12/openais-sam-altman-says-it-would-be-ill-advised-to-go-public-in-2026/",
         "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313125"
+        "scraped_at": "2026-09-13T23:03:02.469001"
     },
     {
-        "title": "Ancient cave art suggests first known humans in Ireland walked over from Wales",
-        "link": "https://www.bbc.com/news/articles/c5y75dl0jpko",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313130"
+        "title": "Claude Fable 5.1 Solves the Cyphral Distich, a 370-year-old cipher",
+        "link": "https://www.vals.ai/blogs/fable-solves-cyphral-distich",
+        "page": 1,
+        "scraped_at": "2026-09-13T23:04:34.942041"
     },
     {
-        "title": "Sub-second Postgres replication to ClickHouse from physical WAL",
-        "link": "https://clickhouse.com/blog/introducing-walshadow",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313136"
+        "title": "Mark Zuckerberg: \"Cambridge Analytica\" (2017)",
+        "link": "https://twitter.com/TechEmails/status/2099214399840059428",
+        "page": 1,
+        "scraped_at": "2026-09-13T23:04:34.942057"
     },
     {
-        "title": "Qwen 3.8 follows GPT-5.5 Pro reasoning prefills",
-        "link": "https://gist.github.com/wsxiaoys/e0286dc6bb624ff5fdf49e7f4c528ba3",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313141"
+        "title": "Flawed Routers Flood University of Wisconsin Internet Time Server (2003)",
+        "link": "https://pages.cs.wisc.edu/~plonka/netgear-sntp/",
+        "page": 1,
+        "scraped_at": "2026-09-13T23:04:34.942072"
     },
     {
-        "title": "All grown-ups were once children, but only few of them remember it",
-        "link": "https://mathstodon.xyz/@tao/117244102901892965",
-        "page": 4,
-        "scraped_at": "2026-09-11T05:02:27.313146"
+        "title": "Bad Code Is Kudzu",
+        "link": "https://vickiboykis.com/2026/09/01/bad-code-is-kudzu/",
+        "page": 1,
+        "scraped_at": "2026-09-13T23:04:34.942093"
+    },
+    {
+        "title": "Why a dispute costs $229 on a $129 pair of shoes",
+        "link": "https://allcentury.github.io/2026/09/02/what-a-dispute-actually-costs/",
+        "page": 1,
+        "scraped_at": "2026-09-13T23:04:34.942118"
+    },
+    {
+        "title": "A computational constitution to stop LLM agents from bricking servers",
+        "link": "https://github.com/misqe/zero-trust-llm",
+        "page": 2,
+        "scraped_at": "2026-09-13T23:20:40.461108"
+    },
+    {
+        "title": "Ask HN: In The Matrix, the bad guys are the 'agents'. Coincidence? Clairvoyance?",
+        "link": "https://news.ycombinator.com/item?id=49688761",
+        "page": 2,
+        "scraped_at": "2026-09-13T23:20:40.461143"
+    },
+    {
+        "title": "Built a Lego minifigure configurator. Shuffle until something makes you laugh",
+        "link": "https://minifigs-studio.vercel.app/",
+        "page": 2,
+        "scraped_at": "2026-09-13T23:20:40.461232"
+    },
+    {
+        "title": "The Outrageous Collapse of a 'Montessori Ponzi'",
+        "link": "https://www.nytimes.com/2026/09/13/business/guidepost-montessori-higher-ground-education-ray-girn.html",
+        "page": 2,
+        "scraped_at": "2026-09-13T23:20:40.461266"
+    },
+    {
+        "title": "Jason Arday and the Corruption of Science",
+        "link": "https://chronicleofhighereducation.substack.com/p/jason-arday-and-the-corruption-of",
+        "page": 2,
+        "scraped_at": "2026-09-13T23:20:40.461307"
     }
 ]
